@@ -20,7 +20,7 @@ Please visit the [Symposium website](https://colloquium-2026.cochrane.org/method
 *Speaker:* Lena Schmidt (UCL)
 
 ### 10:10 – 10:30  
-*Reflections on current state of AI tools selection in RAISE 3*  
+[**Reflections on current state of AI tools selection in RAISE 3**](presentations/2026/JT_methods%20day%20RAISE.pdf)
 Speaker: James Thomas (UCL)
 
 ---
