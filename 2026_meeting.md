@@ -5,90 +5,78 @@ title: 2026 ICASR meeting
 [Home](index.md)|[About](about.md)|[Resources](resources.md)|[Events](events.md)|[Papers](papers.md)|
 
 
-# Introduction
+# Advancing methods for the responsible use of AI in evidence synthesis
 
-The **2026 ICASR** will be a full day satellite event at the Cochrane Colloquium Krakow 2026. It will be held as a methods symposium in collaboration with the Cochrane Methods Executive.
+The **2026 ICASR** was a full day satellite event at the 2026 Cochrane Colloquium in Krakow. It was held as a methods symposium and organised in collaboration with the Cochrane Methods Executive.
 
-Registration for the event is now open. Please visit the [Symposium website](https://colloquium-2026.cochrane.org/methods-symposium/) for more information. 
-
----
-
-## ICASR Overview
-
-- **Location:** Krakow, Poland  
-- **Date:** December 7th, 2026 
-- **Time:** TBA 
-
----
-<!-- 
-## Location and Travel Information
-
-We are meeting at:
-
-**Potsdam Institute for Climate Impacts Research**  
-**Building A561, Hasselmann Hall**  
-Telegrafenberg, 14473 Potsdam, Germany
+Please visit the [Symposium website](https://colloquium-2026.cochrane.org/methods-symposium/) for more information. 
 
 ---
 
 ## Sessions and Presentations
 
-### 14:00 – 14:15  
-[**Introduction to the day**](presentations/2025/ICASR_welcome_and_closing.pdf)
+### 10:00 – 10:10  
+[**Welcome & overview**](presentations/2026/1_LS_opening.pdf)
 *Speaker:* Lena Schmidt (UCL)
 
-### 14:15 – 14:45  
-*Evidence Synthesis Infrastructure Collaborative: Update*  
-Speaker: Will Moy (ESIC secretariat mamber)
+### 10:10 – 10:30  
+*Reflections on current state of AI tools selection in RAISE 3*  
+Speaker: James Thomas (UCL)
 
 ---
 
-### 14:45 – 16:00  
+### 10:30 – 12:30  
 **Presentation Sessions** 
 
-15-min presentations + 10-min shared Q&A (mini-panels of 2 presenters)
-
-#### Part 1
-- [**"Responsible AI in Evidence Synthesis (RAISE): Guidelines Update"**](presentations/2025/J_Thomas_RAISE.pdf) 
-  James Thomas (UCL)
-- [**"Transferability Model"**](presentations/2025/M_Kinlabel_Transferability_model.pdf) 
-  Kinlabel Miyaka (eBASE Africa)  
+#### Session 1: Issues / evidence surrounding AI tool adoption for evidence synthesis
+- [**"From data producer to orchestrator and interpreter: putting people at the centre of AI in evidence synthesis"**](presentations/2026/GeorgiaSalanti_Session%201.pdf) 
+  Georgia Salanti
+- [**"When the Same Prompt Gives Different Answers (and the Same Answer Isn't Always Right): A Taxonomy of Instability Mechanisms, Testing, and Mitigation Strategies for LLM-Assisted Evidence Synthesis Read-and-Evaluate Tasks"**](presentations/2026/CaroleLunny_Session%201.pdf) 
+  Carole Lunny
+- [**"AI Tools to (Semi-)Automate Evidence Synthesis: A Living Rapid Review and Evidence Map"**](presentations/2026/GaelenAdam_Session%201.pdf) 
+  Gaelen Adam  
 - **10 min shared Q&A**
 
-#### Part 2
-- [**"Living Review of Automated Data Extraction Methods"**](presentations/2025/L_Schmidt_LSR_dataextraction.pdf)  
-  Lena Schmidt (UCL)
-- [**"Awesome Systematic Reviews"**](presentations/2025/P_Jemiolo_AwesomeSR.pdf)
-  Paweł Jemioło (AGH University of Krakow)
-- [**"Data – The Bottleneck to Trustworthy SRA"**](presentations/2025/Sandner_Kothari_bottleneck.pdf)  
-  Elias Sandner (CERN) and Kavita Kothari (Systematic Review Consultants)  
+#### Session 2: Applications of AI in evidence synthesis (beyond searching and screening)
+- [**"How Good is Good Enough: Evaluating Automated Data Extraction"**](presentations/2026/AilbheFinnertyMutlu_Session%202.pdf)  
+  Ailbhe Finnerty Mutlu
+- [**"Use of automation to support GRADE certainty of evidence assessment"**](presentations/2026/BernardoSousaPinto_Session%202.pdf)
+  Bernardo Sousa-Pinto
+- [**"Future evidence syntheses - the role of AI, and the role of humans"**](presentations/2026/IainMarshall_Session%202.pdf)  
+  Iain Marshall  
 - **10 min shared Q&A**
 
 ---
 
-### 16:00 – 16:30  
-**Coffee Break** with DESTInY Consortium
+### 13:30 – 14:15  
+- [**"Session 3: Small group discussion"**](presentations/2026/3_Small_groups_DESTINY.pdf)
+  James Thomas
+  
+ For additional meterial see [**"Menti Discussion Results"**](presentations/2026/menti_smallgroups.xlsx)
 
 ---
 
-### 16:30 – 17:30  
-**Discussion: Attitudes and Trust Toward Artificial Intelligence for Evidence Synthesis**  
+### 14:30 – 16:00  
+**Session 4: Panel Discussion with AI tool developers**  
+
+Session 4 started with brief 5 min introductions of each panel member and moderator. See slides [**"Introducing the Panel"**](presentations/2026/4_1_Panel_intros.pdf)
+
+*Panelists:*
+- Karlson Pfannschmidt (Puraite)
+- Hamsa Pillai (Elicit)
+- Hemant Rathi (easySLR)
+- Eitan Agai (PICO Portal)
+- Robert Ayan (Rayyan)
+ 
 *Moderators:*  
-- Jose Meneses-Echavez (Norwegian Institute of Public Health)  
-- Ella Flemyng (Cochrane) [**Understanding Expectations for Evidence Synthesis when using AI: Survey Results**](presentations/2025/E_Flemyng_AccuracySurvey.pdf)
+- Justin Clark (Bond University)  
+- Max Callaghan (Potsdam Institute for Climate Impact Research) 
 
+A collection of tool claims was then presented by Paweł Jemioło, on behalf of ICASR. See [**"Tool claims"**](presentations/2026/4_2_Websites_PanelQA.pdf)
+
+The audience was invited to contribute questions for the panel, see [**"Menti Panel Q&A"**](presentations/2026/menti_panelsession.xlsx). 
 ---
 
-### 17:30 – 18:00   
-[**Keynote: DESTINY – AI-Powered Living Evidence for Climate & Health**](presentations/2025/J_Minx_DESTINY_keynote.pdf)  
-*Speaker:* Jan Minx (PIK)
-
----
-
-### 18:00 – 18:15  
-[**Summary and Meeting Close**](presentations/2025/ICASR_welcome_and_closing.pdf)
-
----
-
-### 19:30  
-**Joint Dinner** at Tomasa, Potsdam -->
+### 16:00 – 16:30   
+[**Closing & Networking**]
+*Matt Page & Justin Clark*
